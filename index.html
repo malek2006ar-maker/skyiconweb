@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="سكاي أيكون للسفريات والسياحة والحج والعمرة - رحلات حج وعمرة وسياحة مميزة">
+    <meta name="keywords" content="سياحة، سفريات، حج، عمرة، رحلات، Sky Icon Travel">
+    <title>سكاي أيكون للسفريات والسياحة والحج والعمرة</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <i class="fas fa-plane-departure"></i>
+            <div class="loader-text">جاري التحميل...</div>
+        </div>
+    </div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="contact-info">
+                    <a href="#" class="contact-item" id="top-phone">
+                        <i class="fas fa-phone"></i>
+                        <span>+966501234567</span>
+                    </a>
+                    <a href="#" class="contact-item" id="top-email">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@skyicon.com</span>
+                    </a>
+                </div>
+                <div class="top-bar-right">
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="ar">العربية</button>
+                        <button class="lang-btn" data-lang="en">English</button>
+                        <button class="lang-btn" data-lang="fr">Français</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" id="social-facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" id="social-instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" id="social-twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" id="social-youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <div class="logo-text-ar" id="site-name-ar">سكاي آيكون للسفريات والسياحة والحج والعمرة</div>
+                    <img src="https://via.placeholder.com/200x80/1e3a8a/ffffff?text=Sky+Icon" alt="Sky Icon Logo" id="site-logo">
+                </div>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link" data-key="nav-home">الرئيسية</a></li>
+                    <li><a href="#about" class="nav-link" data-key="nav-about">من نحن</a></li>
+                    <li><a href="#services" class="nav-link" data-key="nav-services">خدماتنا</a></li>
+                    <li><a href="#packages" class="nav-link" data-key="nav-packages">الباقات</a></li>
+                    <li><a href="#gallery" class="nav-link" data-key="nav-gallery">معرض الصور</a></li>
+                    <li><a href="#testimonials" class="nav-link" data-key="nav-testimonials">آراء العملاء</a></li>
+                    <li><a href="#contact" class="nav-link" data-key="nav-contact">اتصل بنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider" id="home">
+        <div class="slider-container" id="hero-slider">
+            <!-- Slides will be loaded dynamically -->
+        </div>
+        <div class="slider-controls">
+            <button class="slider-btn prev-btn" id="prev-slide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <button class="slider-btn next-btn" id="next-slide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+        </div>
+        <div class="slider-dots" id="slider-dots"></div>
+    </section>
+
+    <!-- Announcements Section -->
+    <section class="announcements-section section-padding" id="announcements">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title" data-key="announcements-title">آخر الأخبار والإعلانات</h2>
+                <p class="section-subtitle" data-key="announcements-subtitle">تابع أحدث عروضنا وأخبارنا المميزة</p>
+            </div>
+            <div class="announcements-grid" id="announcements-grid">
+                <!-- Announcements will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section section-padding" id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title" data-key="about-title">من نحن</h2>
+                <p class="section-subtitle" data-key="about-subtitle">نحن متخصصون في تقديم أفضل خدمات السفر والسياحة</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <h3 data-key="about-heading">سكاي أيكون للسفريات والسياحة</h3>
+                    <p data-key="about-text-1">
+                        نحن وكالة سفريات وسياحة رائدة متخصصة في تنظيم رحلات الحج والعمرة والسياحة العالمية. 
+                        نقدم خدماتنا بأعلى معايير الجودة والاحترافية منذ سنوات طويلة.
+                    </p>
+                    <p data-key="about-text-2">
+                        نفخر بتقديم باقات متنوعة تناسب جميع الفئات والميزانيات، مع ضمان أفضل الأسعار 
+                        وأعلى مستويات الراحة والأمان. فريقنا المحترف يعمل على مدار الساعة لضمان رضاكم التام.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span data-key="feature-1">خبرة أكثر من 10 سنوات</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span data-key="feature-2">فريق عمل محترف</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span data-key="feature-3">أسعار تنافسية</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span data-key="feature-4">خدمة عملاء 24/7</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800" alt="About Us">
+                    <div class="experience-badge">
+                        <div class="badge-number">10+</div>
+                        <div class="badge-text" data-key="years-experience">سنوات من الخبرة</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section section-padding bg-light" id="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title" data-key="services-title">خدماتنا</h2>
+                <p class="section-subtitle" data-key="services-subtitle">نقدم مجموعة متنوعة من الخدمات السياحية المتميزة</p>
+            </div>
+            <div class="services-grid" id="services-grid">
+                <!-- Services will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="packages-section section-padding" id="packages">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title" data-key="packages-title">الباقات السياحية</h2>
+                <p class="section-subtitle" data-key="packages-subtitle">اختر الباقة المناسبة لك من بين باقاتنا المميزة</p>
+            </div>
+            
+            <!-- Package Filters -->
+            <div class="package-filters" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all" data-key="filter-all">الكل</button>
+                <button class="filter-btn" data-filter="hajj" data-key="filter-hajj">الحج</button>
+                <button class="filter-btn" data-filter="umrah" data-key="filter-umrah">العمرة</button>
+                <button class="filter-btn" data-filter="tourism" data-key="filter-tourism">السياحة</button>
+            </div>
+
+            <div class="packages-grid" id="packages-grid">
+                <!-- Packages will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="0">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number" data-count="5000">0</div>
+                    <div class="stat-label" data-key="stat-clients">عميل راضٍ</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="stat-number" data-count="50">0</div>
+                    <div class="stat-label" data-key="stat-destinations">وجهة سياحية</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="stat-number" data-count="15">0</div>
+                    <div class="stat-label" data-key="stat-awards">جائزة تميز</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="stat-number" data-count="10">0</div>
+                    <div class="stat-label" data-key="stat-experience">سنوات خبرة</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section section-padding bg-light" id="gallery">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title" data-key="gallery-title">معرض الصور</h2>
+                <p class="section-subtitle" data-key="gallery-subtitle">تصفح أجمل اللحظات من رحلاتنا السابقة</p>
+            </div>
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Gallery items will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section section-padding" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title" data-key="testimonials-title">آراء العملاء</h2>
+                <p class="section-subtitle" data-key="testimonials-subtitle">ماذا يقول عملاؤنا عن خدماتنا</p>
+            </div>
+            <div class="testimonials-slider" id="testimonials-slider">
+                <!-- Testimonials will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section-padding bg-light" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title" data-key="contact-title">اتصل بنا</h2>
+                <p class="section-subtitle" data-key="contact-subtitle">نسعد بالتواصل معك والإجابة على استفساراتك</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info-cards" data-aos="fade-right">
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h4 data-key="contact-phone-title">الهاتف</h4>
+                        <p id="contact-phone">+966501234567</p>
+                        <a href="#" class="contact-link" data-key="call-now">اتصل الآن</a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4 data-key="contact-email-title">البريد الإلكتروني</h4>
+                        <p id="contact-email-text">info@skyicon.com</p>
+                        <a href="#" class="contact-link" data-key="send-email">راسلنا</a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h4 data-key="contact-whatsapp-title">واتساب</h4>
+                        <p id="contact-whatsapp">+966501234567</p>
+                        <a href="#" class="contact-link" data-key="chat-whatsapp">دردشة واتساب</a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4 data-key="contact-address-title">العنوان</h4>
+                        <p id="contact-address">جدة، المملكة العربية السعودية</p>
+                        <a href="#" class="contact-link" data-key="view-map">عرض الخريطة</a>
+                    </div>
+                </div>
+                <div class="contact-form-container" data-aos="fade-left">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="الاسم الكامل" data-key-placeholder="form-name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="البريد الإلكتروني" data-key-placeholder="form-email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-control" placeholder="رقم الهاتف" data-key-placeholder="form-phone" required>
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control" data-key-placeholder="form-service" required>
+                                <option value="">اختر الخدمة</option>
+                                <option value="hajj" data-key="service-hajj">حج</option>
+                                <option value="umrah" data-key="service-umrah">عمرة</option>
+                                <option value="tourism" data-key="service-tourism">سياحة</option>
+                                <option value="visa" data-key="service-visa">تأشيرة</option>
+                                <option value="hotel" data-key="service-hotel">حجز فندق</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" rows="5" placeholder="رسالتك" data-key-placeholder="form-message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn" data-key="form-submit">
+                            <span>إرسال الرسالة</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column" data-aos="fade-up">
+                    <div class="footer-logo">
+                        <img src="https://via.placeholder.com/200x80/1e3a8a/ffffff?text=Sky+Icon" alt="Sky Icon Logo" id="footer-logo">
+                    </div>
+                    <p class="footer-description" data-key="footer-description">
+                        سكاي أيكون للسفريات والسياحة والحج والعمرة - وجهتك الموثوقة لأفضل تجربة سفر
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" id="footer-facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" id="footer-instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" id="footer-twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" id="footer-youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column" data-aos="fade-up" data-aos-delay="100">
+                    <h4 class="footer-title" data-key="footer-quick-links">روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home" data-key="footer-link-home">الرئيسية</a></li>
+                        <li><a href="#about" data-key="footer-link-about">من نحن</a></li>
+                        <li><a href="#services" data-key="footer-link-services">خدماتنا</a></li>
+                        <li><a href="#packages" data-key="footer-link-packages">الباقات</a></li>
+                        <li><a href="#contact" data-key="footer-link-contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column" data-aos="fade-up" data-aos-delay="200">
+                    <h4 class="footer-title" data-key="footer-services">خدماتنا</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" data-key="footer-service-hajj">رحلات الحج</a></li>
+                        <li><a href="#" data-key="footer-service-umrah">رحلات العمرة</a></li>
+                        <li><a href="#" data-key="footer-service-tourism">السياحة العالمية</a></li>
+                        <li><a href="#" data-key="footer-service-visa">التأشيرات</a></li>
+                        <li><a href="#" data-key="footer-service-hotel">حجوزات الفنادق</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column" data-aos="fade-up" data-aos-delay="300">
+                    <h4 class="footer-title" data-key="footer-contact">معلومات التواصل</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span id="footer-address">جدة، المملكة العربية السعودية</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span id="footer-phone">+966501234567</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span id="footer-email">info@skyicon.com</span>
+                        </li>
+                        <li>
+                            <i class="fab fa-whatsapp"></i>
+                            <span id="footer-whatsapp">+966501234567</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>
+                    &copy; <span id="current-year">2025</span> 
+                    <span data-key="footer-copyright">سكاي أيكون للسفريات والسياحة. جميع الحقوق محفوظة</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="#" class="whatsapp-float" id="whatsapp-float" title="تواصل معنا عبر واتساب">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scroll-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/translations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

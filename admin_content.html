@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم - سكاي أيكون</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <img src="https://via.placeholder.com/200x80/1e3a8a/ffffff?text=Sky+Icon" alt="Logo" class="sidebar-logo">
+            <button class="sidebar-toggle" id="sidebar-toggle">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#dashboard" class="nav-item active" data-section="dashboard">
+                <i class="fas fa-tachometer-alt"></i>
+                <span>لوحة التحكم</span>
+            </a>
+            <a href="#settings" class="nav-item" data-section="settings">
+                <i class="fas fa-cog"></i>
+                <span>الإعدادات العامة</span>
+            </a>
+            <a href="#sliders" class="nav-item" data-section="sliders">
+                <i class="fas fa-images"></i>
+                <span>السلايدر</span>
+            </a>
+            <a href="#services" class="nav-item" data-section="services">
+                <i class="fas fa-concierge-bell"></i>
+                <span>الخدمات</span>
+            </a>
+            <a href="#packages" class="nav-item" data-section="packages">
+                <i class="fas fa-box-open"></i>
+                <span>الباقات</span>
+            </a>
+            <a href="#testimonials" class="nav-item" data-section="testimonials">
+                <i class="fas fa-comments"></i>
+                <span>آراء العملاء</span>
+            </a>
+            <a href="#gallery" class="nav-item" data-section="gallery">
+                <i class="fas fa-camera"></i>
+                <span>معرض الصور</span>
+            </a>
+            <a href="#articles" class="nav-item" data-section="articles">
+                <i class="fas fa-newspaper"></i>
+                <span>المقالات</span>
+            </a>
+            <a href="#announcements" class="nav-item" data-section="announcements">
+                <i class="fas fa-bullhorn"></i>
+                <span>الإعلانات والمنشورات</span>
+            </a>
+            <a href="index.html" class="nav-item" target="_blank">
+                <i class="fas fa-external-link-alt"></i>
+                <span>عرض الموقع</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Bar -->
+        <header class="topbar">
+            <button class="mobile-sidebar-toggle" id="mobile-sidebar-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <h1 class="page-title">لوحة التحكم</h1>
+            <div class="topbar-actions">
+                <button class="btn btn-primary" onclick="window.open('index.html', '_blank')">
+                    <i class="fas fa-eye"></i>
+                    معاينة الموقع
+                </button>
+            </div>
+        </header>
+
+        <!-- Dashboard Section -->
+        <section id="dashboard-section" class="content-section active">
+            <div class="stats-cards">
+                <div class="stat-card">
+                    <div class="stat-icon bg-blue">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 id="services-count">0</h3>
+                        <p>الخدمات</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon bg-green">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 id="packages-count">0</h3>
+                        <p>الباقات</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon bg-orange">
+                        <i class="fas fa-images"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 id="sliders-count">0</h3>
+                        <p>السلايدر</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon bg-purple">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 id="testimonials-count">0</h3>
+                        <p>آراء العملاء</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon bg-teal">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 id="articles-count">0</h3>
+                        <p>المقالات</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon bg-red">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 id="announcements-count">0</h3>
+                        <p>الإعلانات</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="welcome-card">
+                <h2>مرحباً بك في لوحة التحكم</h2>
+                <p>يمكنك من هنا إدارة جميع محتويات موقع سكاي أيكون للسفريات والسياحة</p>
+                <div class="quick-actions">
+                    <button class="btn btn-primary" onclick="navigateToSection('settings')">
+                        <i class="fas fa-cog"></i>
+                        تحديث الإعدادات
+                    </button>
+                    <button class="btn btn-success" onclick="navigateToSection('packages')">
+                        <i class="fas fa-plus"></i>
+                        إضافة باقة جديدة
+                    </button>
+                    <button class="btn btn-info" onclick="window.open('index.html', '_blank')">
+                        <i class="fas fa-eye"></i>
+                        معاينة الموقع
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Settings Section -->
+        <section id="settings-section" class="content-section">
+            <div class="section-header">
+                <h2>الإعدادات العامة</h2>
+                <p>تحديث معلومات الموقع والتواصل</p>
+            </div>
+            
+            <form id="settings-form" class="admin-form">
+                <div class="form-tabs">
+                    <button type="button" class="tab-btn active" data-tab="basic">المعلومات الأساسية</button>
+                    <button type="button" class="tab-btn" data-tab="contact">معلومات التواصل</button>
+                    <button type="button" class="tab-btn" data-tab="social">وسائل التواصل</button>
+                </div>
+
+                <div class="tab-content active" id="basic-tab">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>اسم الموقع (عربي)</label>
+                            <input type="text" name="site_name_ar" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label>اسم الموقع (English)</label>
+                            <input type="text" name="site_name_en" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>اسم الموقع (Français)</label>
+                            <input type="text" name="site_name_fr" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label>رابط الشعار</label>
+                            <input type="url" name="logo_url" class="form-control" id="logo-url-input" required>
+                        </div>
+                    </div>
+                    
+                    <div class="logo-upload-section">
+                        <h4 style="margin-bottom: 15px; color: var(--primary-color);">
+                            <i class="fas fa-upload"></i> رفع شعار جديد
+                        </h4>
+                        <div class="logo-preview-container">
+                            <div class="logo-preview">
+                                <img id="logo-preview-img" src="https://via.placeholder.com/200x80/1e3a8a/ffffff?text=Logo" alt="Logo Preview">
+                            </div>
+                            <div class="logo-upload-controls">
+                                <input type="file" id="logo-file-input" accept="image/*" style="display: none;">
+                                <button type="button" class="btn btn-primary" onclick="document.getElementById('logo-file-input').click()">
+                                    <i class="fas fa-image"></i> اختر صورة
+                                </button>
+                                <button type="button" class="btn btn-success" id="upload-logo-btn" style="display: none;">
+                                    <i class="fas fa-cloud-upload-alt"></i> رفع الشعار
+                                </button>
+                                <div id="upload-progress" style="display: none; margin-top: 10px;">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" id="upload-progress-fill"></div>
+                                    </div>
+                                    <p id="upload-status" style="margin-top: 5px; font-size: 0.9rem;"></p>
+                                </div>
+                            </div>
+                        </div>
+                        <p style="color: #666; font-size: 0.9rem; margin-top: 10px;">
+                            <i class="fas fa-info-circle"></i> 
+                            يمكنك رفع صورة الشعار مباشرة أو استخدام رابط من الإنترنت. الصيغ المدعومة: JPG, PNG, SVG (الحجم الموصى: 200x80 بكسل)
+                        </p>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="contact-tab">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>رقم الهاتف</label>
+                            <input type="tel" name="phone" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label>البريد الإلكتروني</label>
+                            <input type="email" name="email" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>رقم الواتساب</label>
+                            <input type="tel" name="whatsapp" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>العنوان (عربي)</label>
+                            <textarea name="address_ar" class="form-control" rows="2" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>العنوان (English)</label>
+                            <textarea name="address_en" class="form-control" rows="2" required></textarea>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>العنوان (Français)</label>
+                        <textarea name="address_fr" class="form-control" rows="2" required></textarea>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="social-tab">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fab fa-facebook"></i> Facebook</label>
+                            <input type="url" name="facebook" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fab fa-instagram"></i> Instagram</label>
+                            <input type="url" name="instagram" class="form-control">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fab fa-twitter"></i> Twitter</label>
+                            <input type="url" name="twitter" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fab fa-youtube"></i> YouTube</label>
+                            <input type="url" name="youtube" class="form-control">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fab fa-linkedin"></i> LinkedIn</label>
+                            <input type="url" name="linkedin" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fab fa-tiktok"></i> TikTok</label>
+                            <input type="url" name="tiktok" class="form-control">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fab fa-snapchat"></i> Snapchat</label>
+                            <input type="url" name="snapchat" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fab fa-telegram"></i> Telegram</label>
+                            <input type="url" name="telegram" class="form-control">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-save"></i>
+                        حفظ الإعدادات
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Sliders Section -->
+        <section id="sliders-section" class="content-section">
+            <div class="section-header">
+                <h2>إدارة السلايدر</h2>
+                <button class="btn btn-primary" onclick="openModal('slider-modal')">
+                    <i class="fas fa-plus"></i>
+                    إضافة سلايد جديد
+                </button>
+            </div>
+            <div id="sliders-list" class="data-table"></div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services-section" class="content-section">
+            <div class="section-header">
+                <h2>إدارة الخدمات</h2>
+                <button class="btn btn-primary" onclick="openModal('service-modal')">
+                    <i class="fas fa-plus"></i>
+                    إضافة خدمة جديدة
+                </button>
+            </div>
+            <div id="services-list" class="data-table"></div>
+        </section>
+
+        <!-- Packages Section -->
+        <section id="packages-section" class="content-section">
+            <div class="section-header">
+                <h2>إدارة الباقات</h2>
+                <button class="btn btn-primary" onclick="openModal('package-modal')">
+                    <i class="fas fa-plus"></i>
+                    إضافة باقة جديدة
+                </button>
+            </div>
+            <div id="packages-list" class="data-table"></div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials-section" class="content-section">
+            <div class="section-header">
+                <h2>إدارة آراء العملاء</h2>
+                <button class="btn btn-primary" onclick="openModal('testimonial-modal')">
+                    <i class="fas fa-plus"></i>
+                    إضافة رأي جديد
+                </button>
+            </div>
+            <div id="testimonials-list" class="data-table"></div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery-section" class="content-section">
+            <div class="section-header">
+                <h2>إدارة معرض الصور</h2>
+                <button class="btn btn-primary" onclick="openModal('gallery-modal')">
+                    <i class="fas fa-plus"></i>
+                    إضافة صورة جديدة
+                </button>
+            </div>
+            <div id="gallery-list" class="data-grid"></div>
+        </section>
+
+        <!-- Articles Management Section -->
+        <section id="articles-section" class="content-section">
+            <div class="section-header">
+                <h2>إدارة المقالات</h2>
+                <button class="btn btn-primary" onclick="openModal('article-modal')">
+                    <i class="fas fa-plus"></i>
+                    إضافة مقال جديد
+                </button>
+            </div>
+            <div id="articles-list" class="data-table"></div>
+        </section>
+
+        <!-- Announcements Management Section -->
+        <section id="announcements-section" class="content-section">
+            <div class="section-header">
+                <h2>إدارة الإعلانات والمنشورات</h2>
+                <button class="btn btn-primary" onclick="openModal('announcement-modal')">
+                    <i class="fas fa-plus"></i>
+                    إضافة إعلان جديد
+                </button>
+            </div>
+            <div id="announcements-list" class="data-table"></div>
+        </section>
+    </main>
+
+    <!-- Modals will be dynamically generated -->
+    <div id="modal-container"></div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Scripts -->
+    <script src="js/admin.js"></script>
+    <script src="js/admin-articles.js"></script>
+    <script src="js/admin-announcements.js"></script>
+</body>
+</html>
